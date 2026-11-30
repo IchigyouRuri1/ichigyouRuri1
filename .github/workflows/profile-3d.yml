@@ -1,6 +1,9 @@
 name: Update 3D contribution calendar
 
 on:
+  push:
+    paths:
+      - ".github/workflows/profile-3d.yml"
   schedule:
     # Every day at 03:23 Asia/Shanghai (UTC+8).
     - cron: "23 19 * * *"
